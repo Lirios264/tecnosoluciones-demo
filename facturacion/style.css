@@ -1,0 +1,594 @@
+/* ===================================================
+   RESET
+=================================================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#ffffff;
+    color:#1f2937;
+}
+
+a{
+    text-decoration:none;
+    color:#374151;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+button{
+    cursor:pointer;
+    border:none;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===================================================
+   HEADER
+=================================================== */
+
+header{
+
+    height:auto;
+
+    background:#ffffff;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:16px 5%;
+
+    border-bottom:0;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:100;
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.logo img{
+
+    width:auto;
+
+    height:60px;
+
+}
+
+nav{
+
+    display:flex;
+
+    gap:25px;
+
+}
+
+nav a{
+
+    color:#000000;
+
+    font-size:16px;
+
+    font-weight:450;
+
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    color:#2E75F9;
+
+}
+
+.header-buttons{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:30px;
+
+}
+
+/* ===================================================
+   CONTENEDOR
+=================================================== */
+
+.container{
+
+    width:1300px;
+
+    max-width:95%;
+
+    margin:40px auto;
+
+    display:grid;
+
+    grid-template-columns:minmax(0, 2fr) minmax(0, 1fr);
+
+    gap:35px;
+
+}
+
+/* ===================================================
+   TITULOS
+=================================================== */
+
+.checkout h1{
+
+    font-size:45px;
+
+    margin-bottom:20px;
+
+}
+
+.step{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:30px;
+
+}
+
+.step-icon{
+
+    width:38px;
+
+    height:38px;
+
+    border-radius:10px;
+
+    background:#bbf7d0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#16a34a;
+
+}
+
+.step h2{
+
+    font-size:28px;
+
+}
+
+/* ===================================================
+   TARJETAS
+=================================================== */
+
+.card{
+
+    background:white;
+
+    border-radius:16px;
+
+    padding:30px;
+
+    margin-bottom:25px;
+
+    border:1px solid #e0e0e0;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+}
+
+.card-title{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:25px;
+
+}
+
+.card-title i{
+
+    width:45px;
+
+    height:45px;
+
+    background:#EAF2FF;
+
+    color:#2E75F9;
+
+    border-radius:8px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:18px;
+
+}
+
+.card-title h3{
+
+    font-size:22px;
+
+}
+
+/* ===================================================
+   FORMULARIOS
+=================================================== */
+
+.grid-2{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:20px;
+
+}
+
+.input-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+    margin-bottom:18px;
+
+}
+
+.input-group label{
+
+    font-size:14px;
+
+    margin-bottom:8px;
+
+    font-weight:500;
+
+}
+
+.input-group input{
+
+    height:52px;
+
+    border:1px solid #e0e0e0;
+
+    border-radius:8px;
+
+    padding:0 15px;
+
+    transition:.3s;
+
+    font-size:15px;
+
+}
+
+.input-group input:focus{
+
+    border-color:#2E75F9;
+
+    outline:none;
+
+    box-shadow:0 0 0 3px rgba(46,117,249,.15);
+
+}
+/*==================================================
+  MÉTODOS DE PAGO
+==================================================*/
+
+.payment-method{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    border:1px solid #dbe3ec;
+
+    border-radius:12px;
+
+    padding:18px;
+
+    margin-bottom:15px;
+
+    cursor:pointer;
+
+    transition:all .3s ease;
+
+    background:#fff;
+
+}
+
+.payment-method:hover{
+
+    border-color:#2E75F9;
+
+    box-shadow:0 8px 18px rgba(46,117,249,.10);
+
+}
+
+.payment-method.active{
+
+    border:2px solid #2E75F9;
+
+    background:#EAF2FF;
+
+}
+
+.payment-method i{
+
+    font-size:22px;
+
+    color:#2E75F9;
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:8px;
+
+    background:#EAF2FF;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.payment-method h4{
+
+    font-size:16px;
+
+    margin-bottom:4px;
+
+}
+
+.payment-method small{
+
+    color:#6b7280;
+
+}
+
+/*==================================================
+  PANEL RESUMEN
+==================================================*/
+
+.summary{
+
+    background:#fff;
+
+    border:1px solid #e0e0e0;
+
+    border-radius:16px;
+
+    padding:30px;
+
+    height:max-content;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+}
+
+.summary h2{
+
+    font-size:24px;
+
+    margin-bottom:25px;
+
+}
+
+/*==================================================
+  PRODUCTOS
+==================================================*/
+
+.product{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:20px;
+
+}
+
+.product img{
+
+    width:75px;
+
+    height:75px;
+
+    border-radius:12px;
+
+    object-fit:cover;
+
+    border:1px solid #e5e7eb;
+
+}
+
+.product-info{
+
+    flex:1;
+
+}
+
+.product-info h4{
+
+    font-size:15px;
+
+    margin-bottom:5px;
+
+}
+
+.product-info p{
+
+    font-size:13px;
+
+    color:#6b7280;
+
+}
+
+.product span{
+
+    font-weight:600;
+
+    color:#111827;
+
+}
+
+/*==================================================
+  TOTALES
+==================================================*/
+
+hr{
+
+    border:none;
+
+    border-top:1px solid #e0e0e0;
+
+    margin:25px 0;
+
+}
+
+.total-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:15px;
+
+    font-size:15px;
+
+}
+
+.free{
+
+    color:#16a34a;
+
+}
+
+.grand-total{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:25px;
+
+    padding-top:20px;
+
+    border-top:1px solid #e0e0e0;
+
+    font-size:20px;
+
+    font-weight:700;
+
+    color:#2E75F9;
+
+}
+
+/*==================================================
+ BOTONES
+==================================================*/
+
+/* Para que los botones se posicionen uno debajo del otro y ocupen todo el ancho */
+.btn-primary, 
+.btn-secondary {
+    display: block;             /* O width: 100%; para que ocupen todo el ancho */
+    width: 100%;
+    padding: 12px 20px;         /* Espacio interno para darles altura */
+    margin-top: 12px;           /* Separación vertical entre botones */
+    text-align: center;
+    border-radius: 8px;         /* Bordes redondeados */
+    text-decoration: none; 
+    box-sizing: border-box;
+    font-weight: bold;
+}
+
+/* Estilos del botón azul */
+.btn-primary {
+    background-color: #2E75F9;  /* Azul del diseño */
+    color: #ffffff;
+    border: none;
+    font-size: 16px;
+}
+
+/* Estilos del botón blanco con borde gris */
+.btn-secondary {
+    background-color: #ffffff;
+    color: #333333;
+    border: 1px solid #e0e0e0;
+}
+
+@media (max-width: 850px) {
+    .checkout-navbar {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+        height: auto;
+        padding: 12px 5%;
+    }
+
+    .checkout-navbar .logo {
+        min-width: 0;
+    }
+
+    .checkout-navbar .nav-menu a {
+        display: block;
+        padding: 12px 0;
+    }
+
+    .checkout-navbar .header-buttons {
+        justify-content: flex-end;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .checkout-navbar .logo-text {
+        font-size: 18px;
+        white-space: normal;
+    }
+
+    .container {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .grid-2 {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

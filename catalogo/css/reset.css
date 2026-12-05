@@ -1,0 +1,236 @@
+/*==================================================
+    RESET.CSS
+    Proyecto: TecnoSoluciones
+===================================================*/
+
+/*==========================
+    RESET GLOBAL
+===========================*/
+
+*,
+*::before,
+*::after{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/*==========================
+    HTML
+===========================*/
+
+html{
+    scroll-behavior:smooth;
+    font-size:16px;
+}
+
+/*==========================
+    BODY
+===========================*/
+
+body{
+
+    font-family:var(--font-family);
+
+    background:var(--white);
+
+    color:var(--black);
+
+    text-rendering:optimizeLegibility;
+
+    -webkit-font-smoothing:antialiased;
+
+    -moz-osx-font-smoothing:grayscale;
+
+}
+
+/*==========================
+    IMÁGENES
+===========================*/
+
+img,
+picture{
+
+    display:block;
+
+    max-width:100%;
+
+    user-select:none;
+
+}
+
+/*==========================
+    ENLACES
+===========================*/
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+/*==========================
+    LISTAS
+===========================*/
+
+ul,
+ol{
+
+    list-style:none;
+
+}
+
+/*==========================
+    BOTONES
+===========================*/
+
+button{
+
+    border:none;
+
+    outline:none;
+
+    background:none;
+
+    cursor:pointer;
+
+    font-family:inherit;
+
+}
+
+/*==========================
+    FORMULARIOS
+===========================*/
+
+input,
+textarea,
+select{
+
+    border:none;
+
+    outline:none;
+
+    font-family:inherit;
+
+    background:none;
+
+}
+
+/*==========================
+    TABLAS
+===========================*/
+
+table{
+
+    border-collapse:collapse;
+
+}
+
+/*==========================
+    TITULOS
+===========================*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+
+    font-weight:700;
+
+    line-height:1.2;
+
+}
+
+/*==========================
+    PARRAFOS
+===========================*/
+
+p{
+
+    line-height:1.7;
+
+}
+
+/*==========================
+    CONTENEDOR
+===========================*/
+
+.container{
+
+    width:min(92%, var(--container));
+
+    margin:auto;
+
+}
+
+/*==========================
+    SCROLLBAR
+===========================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#f3f3f3;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:999px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--primary-dark);
+
+}
+
+/*==========================
+    SELECCIÓN
+===========================*/
+
+::selection{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+/*==========================
+    UTILIDADES
+===========================*/
+
+.text-center{
+
+    text-align:center;
+
+}
+
+.mt-1{margin-top:10px;}
+.mt-2{margin-top:20px;}
+.mt-3{margin-top:30px;}
+.mt-4{margin-top:40px;}
+
+.mb-1{margin-bottom:10px;}
+.mb-2{margin-bottom:20px;}
+.mb-3{margin-bottom:30px;}
+.mb-4{margin-bottom:40px;}
+
+.hidden{
+
+    display:none;
+
+}

@@ -1,0 +1,227 @@
+.navbar {
+    display: flex !important;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 16px 5%;
+    background-color: #ffffff !important;
+    color: #ffffff;
+    position: relative;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none !important;
+}
+
+.logo:visited {
+    text-decoration: none !important;
+}
+
+.logo img {
+    display: block;
+    width: auto;
+    height: 60px;
+}
+
+.logo-text {
+    color: #09338B;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none !important;
+    white-space: nowrap;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+}
+
+.navbar nav ul {
+    display: flex !important;
+    gap: 25px;
+    list-style: none !important;
+}
+
+.navbar nav ul li a {
+    color: #000000;
+    font-size: 16px;
+    font-weight: 450;
+    text-decoration: none;
+}
+
+.nav-actions {
+    display: flex !important;
+    align-items: center;
+    gap: 30px;
+}
+
+.btn-instalacion {
+    padding: 8px 16px;
+    border-radius: 5px;
+    background-color: #BABABA;
+    color: #000000;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.cart-btn {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    background-color: #f2f2f2;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.win-emoji {
+    font-size: 1.4rem;
+    line-height: 1;
+}
+
+#cart-count {
+    position: absolute;
+    top: -2px;
+    right: -2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #55f046;
+    color: #000000;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.nav-toggle {
+    display: none;
+}
+
+@media (max-width: 850px) {
+    .navbar {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr);
+        justify-content: stretch;
+        gap: 10px;
+        padding: 12px 5%;
+    }
+
+    .logo {
+        min-width: 0;
+        gap: 10px;
+    }
+
+    .logo img {
+        width: 48px;
+        height: 48px;
+        flex: 0 0 48px;
+        object-fit: contain;
+    }
+
+    .logo-text {
+        font-size: 18px;
+        white-space: normal;
+    }
+
+    .navbar .nav-menu {
+        display: none !important;
+        width: 100%;
+    }
+
+    .navbar .nav-menu.is-open {
+        display: block !important;
+    }
+
+    .site-header .nav-menu,
+    .checkout-navbar .nav-menu {
+        display: none !important;
+        width: 100%;
+    }
+
+    .site-header .nav-menu.is-open,
+    .checkout-navbar .nav-menu.is-open {
+        display: block !important;
+    }
+
+    .navbar nav ul {
+        flex-direction: column;
+        gap: 0;
+        width: 100%;
+    }
+
+    .navbar nav ul li a {
+        display: block;
+        padding: 12px 0;
+    }
+
+    .site-header .header-inner {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr);
+        align-items: center;
+        gap: 10px;
+    }
+
+    .site-header .nav-menu a {
+        display: block;
+        padding: 12px 0;
+    }
+
+    .nav-actions {
+        justify-content: flex-end;
+        gap: 12px;
+    }
+
+    .btn-instalacion {
+        padding: 8px 12px;
+    }
+
+    .cart-btn,
+    .nav-toggle {
+        width: 44px;
+        height: 44px;
+        flex: 0 0 44px;
+    }
+
+    .nav-toggle {
+        display: inline-flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+        padding: 0;
+        border: 1px solid #e0e0e0;
+        border-radius: 8px;
+        background-color: #ffffff;
+        color: #09338B;
+        cursor: pointer;
+    }
+
+    .site-header .cart-btn {
+        width: 44px;
+        height: 44px;
+        flex: 0 0 44px;
+    }
+
+    .nav-toggle span {
+        display: block;
+        width: 20px;
+        height: 2px;
+        border-radius: 2px;
+        background-color: currentColor;
+    }
+
+    .nav-toggle:focus-visible {
+        outline: 2px solid #09338B;
+        outline-offset: 2px;
+    }
+}
